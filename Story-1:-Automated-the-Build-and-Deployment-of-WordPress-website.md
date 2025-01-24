@@ -5,7 +5,7 @@
 **Acceptance Criteria:**
 
 Priority:
-1. A Git repository must be created to store the infrastructure and deployment scripts for the WordPress website.
+1. A Git repository must be created to store the infrastructure and deployment scripts for the WordPress website. 
 2. A Bash script must be created to clone the Git repository and sequentially execute all required scripts for infrastructure setup and website deployment.
 3. Write a Bash script that provisions and configures the LEMP stack components, including Linux, Nginx, MariaDB and PHP.
 4. Create a bash script that installs WordPress and configures a MariaDB database.
