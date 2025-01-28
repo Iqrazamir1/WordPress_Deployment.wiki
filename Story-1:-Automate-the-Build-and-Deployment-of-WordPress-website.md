@@ -12,4 +12,4 @@ Priority:
 * Install and configure the LEMP stack which includes Linux (operating system), Nginx (web server), MariaDB (Database) and PHP (programming language). ✅
 * Install WordPress and create a MariaDB database. ✅
 * Set up the configuration files specifically the wp-config.php and the nginx.conf file with the database credentials. ✅
-* Generate a SSL/TLS certificate for the domain. 
+* Generate a SSL/TLS certificate for the domain. ✅
