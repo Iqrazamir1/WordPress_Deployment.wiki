@@ -10,3 +10,6 @@ Priority:
 3. Set up an S3 Bucket and configure IAM roles to allow the EC2 Instance to access the bucket which will store the database credentials. ✅
 4. Generate a CloudFormation YAML file to automatically deploy all of the Infrastructure listed above.  
 
+Optional:
+1. Set up Amazon Inspector for improving security and compliance of my application. Amazon Inspector automatically assess vulnerabilities and potential threats. Set this up on the EC2 Instance.
+2. Set up Amazon CloudWatch for monitoring and observing the application. CloudWatch provides insights for AWS resources and collects logs and events to monitor performance and troubleshoot issues.
