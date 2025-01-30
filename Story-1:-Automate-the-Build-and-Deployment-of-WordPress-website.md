@@ -13,3 +13,5 @@ Priority:
 * Install WordPress and create a MariaDB database. ✅
 * Set up the configuration files specifically the wp-config.php and the nginx.conf file with the database credentials. ✅
 * Generate a SSL/TLS certificate for the domain. ✅
+
+3. Set up GitHub Actions as the CI/CD Pipeline to automatically push changes to the application. ✅
