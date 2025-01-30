@@ -1,6 +1,6 @@
 ### Requirements
-Configure AWS resources for the deployment of the website using the combination of bash scripts and resources such as EC2 Instances, S3 
-Buckets, Elastic IP Address and IAM Role.
+
+Deploy the website on AWS using a combination of bash scripts and resources such as EC2 Instances, S3 Buckets, Elastic IP Address and IAM Role.
 
 ### Acceptance Criteria
 
