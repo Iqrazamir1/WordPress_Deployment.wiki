@@ -1,8 +1,7 @@
-**Requirements:**
-      Automate the build and deployment process of the WordPress website using Bash Scripts and AWS services to streamline the infrastructure provisioning 
-      and deployment process for efficiency and consistency. 
+### Requirements
+Automate the build and deployment process of the WordPress website using Bash Scripts and AWS services such as EC2 Instances, S3 Bucket and Elastic IP Address to streamline the infrastructure provisioning and deployment process. For efficiency and consistency include a CI/CD Pipeline to automatically push changes to the application.
 
-**Acceptance Criteria:**
+### Acceptance Criteria
 
 Priority:
 1. Create a Git repository to store the infrastructure and deployment scripts for the WordPress website. ✅
