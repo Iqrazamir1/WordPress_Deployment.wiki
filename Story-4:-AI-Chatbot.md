@@ -4,4 +4,6 @@ I plan to enhance the website by integrating an AI-powered chatbot developed usi
 ### Acceptance Criteria
 
 Priority:
-1. 
+1. With the use of programming languages such as PHP and JavaScript build a prototype AI Chatbot for the UA92 website. Key use of the ChatBot is answering FAQs about accommodation, course leaders, and courses offered by UA92.
+
+2. Use CSS for the design elements of the webiste. Use UA92’s color scheme, typography, and design elements to ensure consistency with the existing website.
