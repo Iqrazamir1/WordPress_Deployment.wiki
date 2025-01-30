@@ -1,16 +1,11 @@
-**Requirements:**
-      Cloudflare configuration for protecting the application. 
+### Requirements
+To ensure robust security and optimal performance for the application, the below requirements outline the necessary steps for configuring Cloudflare domain protection, Web Application Firewall (WAF), and Distributed Denial of Service (DDoS) mitigation
 
-**Acceptance Criteria:**
+### Acceptance Criteria
 
 Priority:
-1. Website domain needs to be in cloudflare. ✅
-2. Generate a SSL/TLS certificate to verify application domain. ✅
+1. Add a domain name into Cloudflare including setting up the name servers. ✅
+2. Generate a SSL/TLS certificate to verify application domain with full encryption protection. ✅
 
 Optional:
-1. Set up WAF. DDoS and Magic monitor rules to protect the application from common threats and safeguard against attacks. ✅ 
-
-Notes:
-* WAF (Web Application Firewall): WAF will protect my application from SQL injection and vulnerabilities by filtering and monitoring HTTP traffic.
-* DDoS (Distributed Denial of Service): DDoS protection automatically detects attacks, ensuring the website remains online during large attacks.
-* Magic Monitor (Health Checks): Magic Monitor monitors server's availability and performance.
+1. Set up WAF (Web Application Firewall), DDoS (Distributed Denial of Service) and Magic monitor (Health Checks) rules to protect the application from common threats and safeguard against attacks. ✅ 
